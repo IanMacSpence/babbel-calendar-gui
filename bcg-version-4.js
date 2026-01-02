@@ -2,9 +2,13 @@
 // @name         Babbel Availability Helper (Single GUI + Slot Picker)
 // @namespace    babbel-avail
 // @version      1.2
-// @match        https://*.babbel.io/*
+// @match        https://my.babbel.com/en/live-teachers/calendar
 // @grant        none
 // ==/UserScript==
+
+/**
+ * * - slot selector didn't really pan out. I had to click clear selection button to open it which doesn't make sense. 
+ */
 
 (() => {
   "use strict";

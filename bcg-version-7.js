@@ -2,9 +2,14 @@
 // @name         Babbel Availability Helper (Single GUI + Collapsible Slot Picker + Delete All)
 // @namespace    babbel-avail
 // @version      1.4.1
-// @match        https://*.babbel.io/*
+// @match        https://my.babbel.com/en/live-teachers/calendar
 // @grant        none
 // ==/UserScript==
+
+/**
+ * - I needed to add a delete all button
+ * - slot painter still GOOD here and added delete all, but delete all didn't work correctly
+ */
 
 (() => {
   "use strict";

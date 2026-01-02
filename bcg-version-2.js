@@ -6,6 +6,12 @@
 // @grant        none
 // ==/UserScript==
 
+/**
+ * - changed ui look. I don't like the dark look. 
+  - separated guis which i didn't like
+ * - don't need preset
+ */
+
 (() => {
   "use strict";
 

@@ -7,6 +7,13 @@
 // @grant        none
 // ==/UserScript==
 
+/**
+ * -delete all working as expected but slot painting changed...
+ * - needed to drag resize ui
+ * - column names changed from days of the week to dates which was bad....
+ * - header of calendar needed to be sticky
+ */
+
 (() => {
   "use strict";
 

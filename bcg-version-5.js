@@ -2,9 +2,16 @@
 // @name         Babbel Availability Helper (Single GUI + Collapsible Slot Picker)
 // @namespace    babbel-avail
 // @version      1.3
-// @match        https://*.babbel.io/*
+// @match        https://my.babbel.com/en/live-teachers/calendar
 // @grant        none
 // ==/UserScript==
+
+/**
+ * worked well, but no button to click that hids and shows slot selector
+ * - didn't need hide and show panel functionality or alt+a
+ * - the ux was a bit weird. you have to click refresh picker which doesn't really make sense. this shouldn't be needed
+ * - the actual ux for painting the slots was good though, SO REVERT BACK TO THIS
+ */
 
 (() => {
   "use strict";

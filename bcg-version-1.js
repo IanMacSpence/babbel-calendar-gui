@@ -8,6 +8,12 @@
 // @grant        none
 // ==/UserScript==
 
+/**
+ * only add classes and delete classes buttons
+ * - no slot picker 
+ * - worked well, but only for the week that was hardcoded
+ */
+
 (() => {
   "use strict";
 
