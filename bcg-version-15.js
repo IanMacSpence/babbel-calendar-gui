@@ -9,7 +9,7 @@
 
 /**
  * - Added the ability to ignore slots that are already booked on Babbel when adding availability via the slot selector.
- * NEXT: 
+ * NEXT: time to edit the UI of the script as per the todos.
  */
 
 (() => {
